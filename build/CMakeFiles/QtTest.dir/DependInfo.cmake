@@ -1,0 +1,26 @@
+
+# Consider dependencies only in project.
+set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)
+
+# The set of languages for which implicit dependencies are needed:
+set(CMAKE_DEPENDS_LANGUAGES
+  )
+
+# The set of dependency files which are needed:
+set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "" "QtTest_autogen/timestamp" "custom" "QtTest_autogen/deps"
+  "/workspaces/LINUX-GCC-emergency/build/QtTest_autogen/mocs_compilation.cpp" "CMakeFiles/QtTest.dir/QtTest_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/QtTest.dir/QtTest_autogen/mocs_compilation.cpp.o.d"
+  "/workspaces/LINUX-GCC-emergency/main.cpp" "CMakeFiles/QtTest.dir/main.cpp.o" "gcc" "CMakeFiles/QtTest.dir/main.cpp.o.d"
+  "/workspaces/LINUX-GCC-emergency/mainwindow.cpp" "CMakeFiles/QtTest.dir/mainwindow.cpp.o" "gcc" "CMakeFiles/QtTest.dir/mainwindow.cpp.o.d"
+  )
+
+# Targets to which this target links which contain Fortran sources.
+set(CMAKE_Fortran_TARGET_LINKED_INFO_FILES
+  )
+
+# Targets to which this target links which contain Fortran sources.
+set(CMAKE_Fortran_TARGET_FORWARD_LINKED_INFO_FILES
+  )
+
+# Fortran module output directory.
+set(CMAKE_Fortran_TARGET_MODULE_DIR "")

@@ -1,0 +1,5 @@
+/workspaces/LINUX-GCC-emergency/build/CMakeFiles/QtTest.dir
+/workspaces/LINUX-GCC-emergency/build/CMakeFiles/edit_cache.dir
+/workspaces/LINUX-GCC-emergency/build/CMakeFiles/rebuild_cache.dir
+/workspaces/LINUX-GCC-emergency/build/CMakeFiles/QtTest_autogen_timestamp_deps.dir
+/workspaces/LINUX-GCC-emergency/build/CMakeFiles/QtTest_autogen.dir
